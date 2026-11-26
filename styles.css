@@ -1,0 +1,1414 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f7f5ef;
+  color: #193431;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #b6532d;
+  outline-offset: 4px;
+}
+
+.section-wrap {
+  width: min(1160px, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 20;
+  top: .75rem;
+  left: .75rem;
+  padding: .7rem 1rem;
+  transform: translateY(-160%);
+  background: #fffefa;
+  color: #193431;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.site-header {
+  position: relative;
+  z-index: 5;
+  background: #f7f5ef;
+}
+
+.header-inner {
+  width: min(1320px, calc(100% - 3rem));
+  min-height: 88px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+  color: #193431;
+  text-decoration: none;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  line-height: 1.15;
+}
+
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.brand-subtitle {
+  display: block;
+  margin-top: .35rem;
+  font-size: .57rem;
+  font-weight: 500;
+  letter-spacing: .2em;
+}
+
+.primary-navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.2rem, 3vw, 2.7rem);
+}
+
+.primary-navigation a {
+  position: relative;
+  color: #435653;
+  text-decoration: none;
+  font-size: .87rem;
+}
+
+.primary-navigation a::after {
+  position: absolute;
+  right: 0;
+  bottom: -.45rem;
+  left: 0;
+  height: 1px;
+  background: #934329;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .2s ease;
+}
+
+.primary-navigation a:hover::after,
+.primary-navigation a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.primary-navigation a[aria-current="page"] {
+  color: #193431;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hero {
+  position: relative;
+  min-height: min(720px, 76vw);
+  min-height: min(720px, 76svh);
+  overflow: hidden;
+  background: #193431;
+  color: #fffefa;
+}
+
+.hero::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(9 29 28 / 72%) 0%, rgb(9 29 28 / 39%) 48%, rgb(9 29 28 / 6%) 100%), linear-gradient(0deg, rgb(9 29 28 / 25%), transparent 50%);
+  content: "";
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(1160px, calc(100% - 3rem));
+  margin: auto;
+  padding-block: clamp(6rem, 15vw, 12rem);
+}
+
+.eyebrow {
+  margin: 0 0 .85rem;
+  color: #934329;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow,
+.page-hero .eyebrow,
+.booking-banner .eyebrow {
+  color: #f0c4a6;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+.quote-copy h2 {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -.025em;
+  line-height: 1.1;
+}
+
+.hero h1 {
+  max-width: 720px;
+  margin-bottom: 1.4rem;
+  font-size: clamp(3.5rem, 8vw, 7.2rem);
+}
+
+.hero-copy {
+  max-width: 475px;
+  margin-bottom: 2rem;
+  color: #f3f1e9;
+  font-size: 1.05rem;
+}
+
+.hero-caption {
+  position: absolute;
+  z-index: 1;
+  right: max(1.5rem, calc((100% - 1160px) / 2));
+  bottom: 1.5rem;
+  margin: 0;
+  color: #fffefa;
+  font-size: .7rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+  padding: .8rem 1.2rem;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-size: .86rem;
+  font-weight: 600;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-light {
+  background: #fffefa;
+  color: #193431;
+}
+
+.button-light:hover {
+  background: #e8e4d8;
+}
+
+.button-dark {
+  background: #193431;
+  color: #fffefa;
+  cursor: pointer;
+}
+
+.button-dark:hover {
+  background: #284b46;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: end;
+  padding-block: clamp(5rem, 9vw, 8rem);
+}
+
+.intro h2,
+.section-heading h2,
+.quote-copy h2,
+.booking-aside h2,
+.contact-copy h2,
+.contact-hours h2,
+.restaurant-copy h2,
+.menu-preview h2,
+.restaurant-note h2,
+.story-copy h2 {
+  margin-bottom: 0;
+  font-size: clamp(2.4rem, 5vw, 4.1rem);
+}
+
+.intro-copy {
+  max-width: 490px;
+  padding-bottom: .35rem;
+  color: #435653;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: .25rem;
+  border-bottom: 1px solid #934329;
+  color: #193431;
+  text-decoration: none;
+  font-size: .86rem;
+  font-weight: 600;
+}
+
+.text-link:hover {
+  color: #71341f;
+}
+
+.experience-band {
+  padding-block: 5.5rem 6rem;
+  background: #ebe8de;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.section-heading h2 {
+  font-size: clamp(2.3rem, 4vw, 3.4rem);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.feature-card {
+  background: #f7f5ef;
+}
+
+.feature-card img {
+  width: 100%;
+  aspect-ratio: 1.28;
+  object-fit: cover;
+}
+
+.feature-card-content {
+  padding: 1.5rem 1.5rem 1.8rem;
+}
+
+.feature-card-content .eyebrow {
+  margin-bottom: .55rem;
+}
+
+.feature-card h3,
+.activity-item h3,
+.menu-item h3 {
+  margin-bottom: .45rem;
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.feature-card-content p:last-child {
+  margin-bottom: 0;
+  color: #435653;
+  font-size: .91rem;
+}
+
+.quote-section {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 4rem;
+  align-items: center;
+  padding-block: clamp(5rem, 10vw, 8rem);
+}
+
+.quote-copy>p:last-child {
+  max-width: 310px;
+  margin-top: 1.25rem;
+  color: #435653;
+}
+
+.carousel {
+  min-width: 0;
+}
+
+.carousel-slide {
+  margin: 0;
+}
+
+.carousel-slide img {
+  width: 100%;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+}
+
+.carousel-slide figcaption {
+  margin-top: .65rem;
+  color: #435653;
+  font-size: .82rem;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: .8rem;
+}
+
+.carousel-count {
+  margin: 0;
+  color: #435653;
+  font-size: .8rem;
+}
+
+.carousel-buttons {
+  display: flex;
+  gap: .5rem;
+}
+
+.carousel-buttons button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #193431;
+  border-radius: 50%;
+  background: transparent;
+  color: #193431;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.carousel-buttons button:hover {
+  background: #193431;
+  color: #fffefa;
+}
+
+.booking-banner {
+  background: #193431;
+  color: #fffefa;
+}
+
+.booking-banner-inner {
+  display: flex;
+  min-height: 260px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.booking-banner h2 {
+  margin-bottom: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.site-footer {
+  padding-top: 4rem;
+  background: #e9e7df;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+}
+
+.brand-footer {
+  font-size: .84rem;
+}
+
+.footer-note {
+  margin: 1rem 0 0;
+  color: #435653;
+  font-size: .87rem;
+}
+
+.footer-main h2 {
+  margin-bottom: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: .77rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.footer-contact,
+.footer-links {
+  color: #435653;
+  font-size: .85rem;
+}
+
+.footer-contact address {
+  margin-bottom: .65rem;
+  font-style: normal;
+}
+
+.footer-contact a,
+.footer-links a {
+  color: #435653;
+  text-decoration: none;
+}
+
+.footer-contact a:hover,
+.footer-links a:hover {
+  color: #71341f;
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: grid;
+  justify-items: start;
+  gap: .45rem;
+}
+
+.footer-links h2 {
+  margin-bottom: .25rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+  border-top: 1px solid #d3d1c8;
+  color: #59645f;
+  font-size: .73rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.page-hero {
+  position: relative;
+  display: flex;
+  min-height: 490px;
+  align-items: center;
+  overflow: hidden;
+  background-color: #193431;
+  background-position: center;
+  background-size: cover;
+  color: #fffefa;
+}
+
+.page-hero::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(9 29 28 / 77%), rgb(9 29 28 / 24%));
+  content: "";
+}
+
+.page-hero>.section-wrap {
+  position: relative;
+  z-index: 1;
+  padding-block: 5rem;
+}
+
+.page-hero h1 {
+  max-width: 700px;
+  margin-bottom: 1rem;
+  font-size: clamp(3.4rem, 8vw, 6.5rem);
+}
+
+.page-hero .section-wrap>p:last-child {
+  max-width: 450px;
+  margin-bottom: 0;
+  color: #f3f1e9;
+}
+
+.page-hero-booking {
+  background-image: url("bilder/hotellrum.webp");
+  background-position: center 48%;
+}
+
+.page-hero-contact {
+  background-image: url("bilder/havsglimt-kust.webp");
+  background-position: center 58%;
+}
+
+.page-hero-experiences {
+  background-image: url("bilder/gotland-strand.webp");
+  background-position: center 53%;
+}
+
+.page-hero-restaurant {
+  background-image: url("bilder/middag.webp");
+  background-position: center 52%;
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  gap: clamp(3rem, 8vw, 7rem);
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.booking-aside h2 {
+  font-size: clamp(2.25rem, 4vw, 3.4rem);
+}
+
+.detail-list {
+  margin: 2.2rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.detail-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: .9rem;
+  border-bottom: 1px solid #d9d8ce;
+  font-size: .83rem;
+}
+
+.detail-list li span {
+  color: #435653;
+}
+
+.detail-list li strong {
+  text-align: right;
+  font-weight: 600;
+}
+
+.small-note {
+  color: #435653;
+  font-size: .82rem;
+}
+
+.small-note a {
+  color: #71341f;
+  text-underline-offset: .15em;
+}
+
+.form-panel {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: #fffefa;
+}
+
+.form-panel h2 {
+  margin-bottom: .5rem;
+  font-size: 1.8rem;
+}
+
+.form-intro {
+  margin-bottom: 1.7rem;
+  color: #435653;
+  font-size: .9rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+}
+
+.form-field-wide {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.form-field label span {
+  color: #934329;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: .65rem .75rem;
+  border: 1px solid #b9bdb4;
+  border-radius: 0;
+  background: #fffefa;
+  color: #193431;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.booking-form>.button {
+  margin-top: 1.4rem;
+}
+
+.form-disclaimer {
+  margin: .9rem 0 0;
+  color: #435653;
+  font-size: .74rem;
+}
+
+.form-status {
+  min-height: 1.5em;
+  margin: .6rem 0 0;
+  color: #20583b;
+  font-size: .87rem;
+  font-weight: 600;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr .95fr;
+  gap: clamp(3rem, 9vw, 8rem);
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.contact-copy>p:not(.eyebrow) {
+  max-width: 460px;
+  margin-top: 1.3rem;
+  color: #435653;
+}
+
+.contact-detail {
+  margin-top: 2rem;
+}
+
+.contact-detail h3 {
+  margin-bottom: .3rem;
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.contact-detail a {
+  color: #71341f;
+  font-weight: 600;
+  text-underline-offset: .2em;
+}
+
+.contact-detail p {
+  margin: .25rem 0 0;
+  color: #435653;
+  font-size: .82rem;
+}
+
+.contact-card {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: #ebe8de;
+}
+
+.contact-card h2 {
+  margin-bottom: .45rem;
+  font-size: 2rem;
+}
+
+.contact-card>p:not(.eyebrow) {
+  color: #435653;
+}
+
+.map-placeholder {
+  position: relative;
+  display: grid;
+  min-height: 210px;
+  place-items: center;
+  overflow: hidden;
+  margin-block: 1.4rem;
+  background: #dce5df;
+}
+
+.map-placeholder::before,
+.map-placeholder::after {
+  position: absolute;
+  width: 160%;
+  height: 30px;
+  border: 1px solid #c1d0c8;
+  border-radius: 50%;
+  content: "";
+  transform: rotate(-24deg);
+}
+
+.map-placeholder::after {
+  width: 130%;
+  transform: rotate(30deg);
+}
+
+.map-sea-label {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: #526e6b;
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-size: .9rem;
+  font-style: italic;
+}
+
+.map-island {
+  position: absolute;
+  width: 75px;
+  height: 145px;
+  border: 1px solid #b8c5a6;
+  border-radius: 45% 52% 43% 54%;
+  background: #d3d9c4;
+  transform: rotate(12deg);
+}
+
+.map-pin {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 37px;
+  height: 37px;
+  place-items: center;
+  border: 2px solid #fffefa;
+  border-radius: 50% 50% 50% 0;
+  background: #934329;
+  color: #fffefa;
+  font-family: "Iowan Old Style", Georgia, serif;
+  transform: translate(20px, -4px) rotate(-45deg);
+}
+
+.map-pin>span {
+  transform: rotate(45deg);
+}
+
+.map-label {
+  position: absolute;
+  z-index: 1;
+  margin: 3.6rem 0 0 5.5rem;
+  color: #193431;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.contact-hours {
+  padding-block: 4rem;
+  background: #ebe8de;
+}
+
+.contact-hours-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  gap: 3rem;
+}
+
+.contact-hours h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.contact-hours-inner>p {
+  max-width: 400px;
+  margin: 0;
+  color: #435653;
+}
+
+.story-section {
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  gap: clamp(3rem, 8vw, 7rem);
+  align-items: center;
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.story-image img {
+  width: 100%;
+  aspect-ratio: 1.15;
+  object-fit: cover;
+}
+
+.story-copy>p:not(.eyebrow) {
+  margin-top: 1.1rem;
+  color: #435653;
+}
+
+.story-copy .text-link {
+  margin-top: .7rem;
+}
+
+.activity-list {
+  padding-block: 5rem 6rem;
+  background: #ebe8de;
+}
+
+.activity-list .section-heading {
+  align-items: end;
+}
+
+.activity-list .section-heading>p {
+  max-width: 350px;
+  margin: 0 0 .35rem;
+  color: #435653;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr auto;
+  gap: 1rem;
+  align-items: start;
+  padding-block: 1.5rem;
+  border-top: 1px solid #c9c9bd;
+}
+
+.activity-number {
+  padding-top: .2rem;
+  color: #934329;
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+.activity-item h3 {
+  font-size: 1.25rem;
+}
+
+.activity-item p {
+  max-width: 300px;
+  margin: 0;
+  color: #435653;
+  font-size: .83rem;
+}
+
+.activity-time {
+  padding-top: .2rem;
+  color: #435653;
+  font-size: .74rem;
+  white-space: nowrap;
+}
+
+.restaurant-intro {
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  gap: clamp(3rem, 8vw, 7rem);
+  align-items: center;
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.restaurant-image img {
+  width: 100%;
+  aspect-ratio: 1.15;
+  object-fit: cover;
+}
+
+.restaurant-copy>p:not(.eyebrow) {
+  margin-top: 1rem;
+  color: #435653;
+}
+
+.opening-hours {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  margin-block: 1.5rem;
+  padding-block: 1rem;
+  border-block: 1px solid #d9d8ce;
+  font-size: .84rem;
+}
+
+.opening-hours span {
+  color: #435653;
+}
+
+.menu-preview {
+  padding-block: 5rem 6rem;
+  background: #ebe8de;
+}
+
+.menu-preview-inner {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: clamp(3rem, 8vw, 7rem);
+}
+
+.menu-preview-inner>div:first-child>p:last-child {
+  max-width: 330px;
+  margin-top: 1rem;
+  color: #435653;
+  font-size: .88rem;
+}
+
+.menu-items {
+  border-top: 1px solid #c9c9bd;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.3rem;
+  border-bottom: 1px solid #c9c9bd;
+}
+
+.menu-item .eyebrow {
+  margin-bottom: .3rem;
+  font-size: .63rem;
+}
+
+.menu-item h3 {
+  margin-bottom: .25rem;
+}
+
+.menu-item p:last-child {
+  margin: 0;
+  color: #435653;
+  font-size: .83rem;
+}
+
+.menu-item>span {
+  color: #193431;
+  font-size: .86rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.restaurant-note {
+  padding-block: 5rem 6rem;
+  text-align: center;
+}
+
+.restaurant-note h2 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+}
+
+@media (max-width: 800px) {
+  .header-inner {
+    min-height: 76px;
+  }
+
+  .js .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    padding: .5rem 0 .5rem .75rem;
+    border: 0;
+    background: transparent;
+    color: #193431;
+    cursor: pointer;
+  }
+
+  .menu-toggle-label {
+    font-size: .82rem;
+    font-weight: 600;
+  }
+
+  .menu-icon,
+  .menu-icon::before,
+  .menu-icon::after {
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: currentColor;
+  }
+
+  .menu-icon {
+    position: relative;
+  }
+
+  .menu-icon::before,
+  .menu-icon::after {
+    position: absolute;
+    left: 0;
+    content: "";
+  }
+
+  .menu-icon::before {
+    top: -6px;
+  }
+
+  .menu-icon::after {
+    top: 6px;
+  }
+
+  .primary-navigation {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: .5rem 1.5rem 1rem;
+    border-top: 1px solid #d9d8ce;
+    background: #f7f5ef;
+  }
+
+  .js .primary-navigation {
+    display: none;
+  }
+
+  .js .primary-navigation.is-open {
+    display: flex;
+  }
+
+  .primary-navigation a {
+    padding: .8rem 0;
+    border-bottom: 1px solid #d9d8ce;
+  }
+
+  .primary-navigation a::after {
+    display: none;
+  }
+
+  .hero {
+    min-height: 640px;
+    min-height: 78svh;
+  }
+
+  .hero::after {
+    background: linear-gradient(90deg, rgb(9 29 28 / 72%), rgb(9 29 28 / 17%)), linear-gradient(0deg, rgb(9 29 28 / 35%), transparent 60%);
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .intro-copy {
+    max-width: 600px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .feature-card:last-child {
+    display: none;
+  }
+
+  .quote-section {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .quote-copy>p:last-child {
+    max-width: 500px;
+  }
+
+  .booking-layout,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .booking-aside {
+    max-width: 650px;
+  }
+
+  .contact-layout {
+    gap: 2rem;
+  }
+
+  .contact-copy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+  }
+
+  .contact-copy>.eyebrow,
+  .contact-copy>h2,
+  .contact-copy>p:not(.eyebrow) {
+    grid-column: 1 / -1;
+  }
+
+  .contact-detail {
+    margin-top: 1.3rem;
+  }
+
+  .contact-hours-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-hours-inner .button {
+    justify-self: start;
+  }
+
+  .story-section,
+  .restaurant-intro {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .activity-item {
+    grid-template-columns: 2rem 1fr;
+  }
+
+  .activity-time {
+    grid-column: 2;
+  }
+
+  .menu-preview-inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+
+  .section-wrap,
+  .header-inner {
+    width: min(100% - 2rem, 1160px);
+  }
+
+  .brand {
+    gap: .55rem;
+    font-size: .78rem;
+  }
+
+  .brand-mark {
+    width: 37px;
+    height: 37px;
+  }
+
+  .hero {
+    min-height: 620px;
+    min-height: 82svh;
+  }
+
+  .hero-content {
+    width: calc(100% - 2rem);
+    padding-block: 8rem 6rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.35rem, 15vw, 5rem);
+  }
+
+  .hero-copy {
+    max-width: 360px;
+    font-size: .96rem;
+  }
+
+  .hero-caption {
+    right: 1rem;
+    bottom: 1rem;
+    font-size: .62rem;
+  }
+
+  .intro {
+    padding-block: 4rem;
+  }
+
+  .intro h2,
+  .section-heading h2,
+  .quote-copy h2,
+  .booking-aside h2,
+  .contact-copy h2,
+  .contact-hours h2,
+  .restaurant-copy h2,
+  .menu-preview h2,
+  .restaurant-note h2,
+  .story-copy h2 {
+    font-size: 2.55rem;
+  }
+
+  .experience-band {
+    padding-block: 4rem;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .feature-card:last-child {
+    display: block;
+  }
+
+  .feature-card img {
+    aspect-ratio: 1.4;
+  }
+
+  .quote-section {
+    padding-block: 4rem;
+  }
+
+  .booking-banner-inner {
+    min-height: 260px;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem 1rem;
+  }
+
+  .footer-main>div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: .3rem;
+  }
+
+  .page-hero {
+    min-height: 430px;
+  }
+
+  .page-hero h1 {
+    font-size: 3.7rem;
+  }
+
+  .booking-layout,
+  .contact-layout,
+  .story-section,
+  .restaurant-intro {
+    padding-block: 3.5rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-field-wide {
+    grid-column: auto;
+  }
+
+  .form-panel {
+    padding: 1.3rem;
+  }
+
+  .contact-copy {
+    display: block;
+  }
+
+  .contact-detail {
+    margin-top: 1.5rem;
+  }
+
+  .contact-hours-inner {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .story-section,
+  .restaurant-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image {
+    order: 0;
+  }
+
+  .activity-list {
+    padding-block: 4rem;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-item {
+    gap: .65rem;
+  }
+
+  .activity-item h3 {
+    font-size: 1.15rem;
+  }
+
+  .activity-time {
+    font-size: .7rem;
+  }
+
+  .menu-preview {
+    padding-block: 4rem;
+  }
+
+  .menu-item {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

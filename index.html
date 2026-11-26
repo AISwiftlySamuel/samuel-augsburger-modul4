@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183431">
+  <meta name="description"
+    content="Bo nära havet på Havsglimt, ett personligt kusthotell på Gotland. Upptäck våra rum och restaurang.">
+  <title>Havsglimt Hotell – ett stilla Gotland</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Havsglimt Hotell – startsida">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HAVSGLIMT<span class="brand-subtitle">HOTELL · GOTLAND</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-toggle-label">Meny</span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Huvudmeny">
+        <a aria-current="page" href="index.html">Hem</a>
+        <a href="boka.html">Boka</a>
+        <a href="restaurang.html">Restaurang</a>
+        <a href="kontakta.html">Kontakta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img class="hero-image" src="bilder/havsglimt-kust.webp" alt="Vågor rullar in mot kusten i kvällsljus"
+        width="1600" height="1000" fetchpriority="high">
+      <div class="hero-content">
+        <p class="eyebrow">En plats att landa på</p>
+        <h1>Hitta lugnet<br>vid havet.</h1>
+        <p class="hero-copy">Välkommen till ett personligt kusthotell där Gotland får ta plats – i maten, utsikten och
+          de små stunderna.</p>
+        <a class="button button-light" href="boka.html">Upptäck våra rum <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="hero-caption">Västra Gotland · 57° 38′ N</p>
+    </section>
+
+    <section class="intro section-wrap">
+      <div>
+        <p class="eyebrow">Långt från vardagen</p>
+        <h2>Havsluft, långfrukost<br>och tid för det viktiga.</h2>
+      </div>
+      <div class="intro-copy">
+        <p>Havsglimt är ett litet hotell med 18 rum, inrymt i ett varsamt renoverat stenhus vid kusten. Här börjar dagen
+          med nybakat bröd och slutar gärna med solnedgång över havet.</p>
+        <a class="text-link" href="kontakta.html">Fråga oss om platsen <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="experience-band" aria-labelledby="experience-heading">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Det lilla extra</p>
+            <h2 id="experience-heading">Dagar att minnas.</h2>
+          </div>
+          <a class="text-link" href="restaurang.html">Upptäck restaurangen <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="card-grid">
+          <article class="feature-card">
+            <img src="bilder/gotland-strand.webp" alt="En stilla strand med klart vatten och mjuka vågor" width="900"
+              height="700" loading="lazy">
+            <div class="feature-card-content">
+              <p class="eyebrow">Utomhus</p>
+              <h3>Havet runt hörnet</h3>
+              <p>Hitta din egen strand, låna en cykel och följ kustvägen i din takt.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="bilder/hotellrum.webp" alt="Ljust och ombonat hotellrum med utsikt mot naturen" width="900"
+              height="700" loading="lazy">
+            <div class="feature-card-content">
+              <p class="eyebrow">Vila</p>
+              <h3>Rum med ro</h3>
+              <p>Naturmaterial, svala lakan och gott om plats att bara vara.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="bilder/middag.webp" alt="Ett dukat bord med säsongens råvaror i kvällsljus" width="900"
+              height="700" loading="lazy">
+            <div class="feature-card-content">
+              <p class="eyebrow">Smaker</p>
+              <h3>Från öns skafferi</h3>
+              <p>En avslappnad middag med råvaror från Gotland och trakten.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section section-wrap">
+      <div class="quote-copy">
+        <p class="eyebrow">En glimt av Havsglimt</p>
+        <h2>Varje kväll<br>har sin horisont.</h2>
+        <p>Bläddra bland några av våra favoritstunder från livet vid kusten.</p>
+      </div>
+      <div class="carousel" role="region" aria-roledescription="bildspel" aria-label="Bilder från Havsglimt">
+        <figure class="carousel-slide" data-slide>
+          <img src="bilder/havsglimt-kust.webp" alt="Vågor som rullar in mot kusten i kvällsljus" width="1200"
+            height="800" loading="lazy">
+          <figcaption>Vågor vid kusten i kvällsljus</figcaption>
+        </figure>
+        <figure class="carousel-slide" data-slide hidden>
+          <img src="bilder/gotland-strand.webp" alt="Lugn strand med vågor som rullar in mot land" width="1200"
+            height="800" loading="lazy">
+          <figcaption>Morgonpromenad vid havet</figcaption>
+        </figure>
+        <figure class="carousel-slide" data-slide hidden>
+          <img src="bilder/hotellrum.webp" alt="Ett ljust rum med textilier i naturtoner" width="1200" height="800"
+            loading="lazy">
+          <figcaption>En stilla stund på rummet</figcaption>
+        </figure>
+        <div class="carousel-controls">
+          <p class="carousel-count" aria-live="polite"><span data-slide-count>1</span> / 3</p>
+          <div class="carousel-buttons">
+            <button type="button" data-slide-prev aria-label="Visa föregående bild">←</button>
+            <button type="button" data-slide-next aria-label="Visa nästa bild">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-banner">
+      <div class="section-wrap booking-banner-inner">
+        <div>
+          <p class="eyebrow">Din plats vid havet väntar</p>
+          <h2>Vi ses på Gotland.</h2>
+        </div>
+        <a class="button button-light" href="boka.html">Planera din vistelse <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-main">
+      <div>
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span>HAVSGLIMT<span class="brand-subtitle">HOTELL · GOTLAND</span></span>
+        </a>
+        <p class="footer-note">En liten plats med stor utsikt.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Hitta hit</h2>
+        <address>Strandvägen 12<br>623 55 Klintehamn</address>
+        <a href="tel:+46498123456">+46 (0)498 12 34 56</a><br>
+        <a href="mailto:hej@havsglimt.se">hej@havsglimt.se</a>
+      </div>
+      <div class="footer-links">
+        <h2>Utforska</h2>
+        <a href="boka.html">Boka vistelse</a>
+        <a href="restaurang.html">Restaurang</a>
+        <a href="kontakta.html">Kontakta oss</a>
+      </div>
+    </div>
+    <div class="footer-bottom section-wrap">
+      <p>© 2026 Havsglimt Hotell</p>
+      <p>En fiktiv hotellwebbplats skapad som skoluppgift.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
