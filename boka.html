@@ -1,22 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="sv">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183431">
-  <meta name="description" content="Planera din vistelse på Havsglimt Hotell på Gotland. Skicka en bokningsförfrågan om rum och datum.">
+  <meta name="description"
+    content="Planera din vistelse på Havsglimt Hotell på Gotland. Skicka en bokningsförfrågan om rum och datum.">
   <title>Boka din vistelse – Havsglimt Hotell</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Hoppa till innehållet</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Havsglimt Hotell – startsida"><span class="brand-mark" aria-hidden="true">H</span><span>HAVSGLIMT<span class="brand-subtitle">HOTELL · GOTLAND</span></span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="menu-toggle-label">Meny</span></button>
+      <a class="brand" href="index.html" aria-label="Havsglimt Hotell – startsida"><span class="brand-mark"
+          aria-hidden="true">H</span><span>HAVSGLIMT<span class="brand-subtitle">HOTELL · GOTLAND</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span
+          class="menu-icon" aria-hidden="true"></span><span class="menu-toggle-label">Meny</span></button>
       <nav class="primary-navigation" id="primary-navigation" aria-label="Huvudmeny">
-        <a href="index.html">Hem</a><a aria-current="page" href="boka.html">Boka</a><a href="restaurang.html">Restaurang</a><a href="kontakta.html">Kontakta</a>
+        <a href="index.html">Hem</a>
+        <a aria-current="page" href="boka.html">Boka</a>
+        <a href="restaurang.html">Restaurang</a>
+        <a href="hitta.html">Hitta hit</a>
+        <a href="kontakta.html">Kontakta</a>
       </nav>
     </div>
   </header>
@@ -38,7 +47,8 @@
           <li><span>Frukost</span><strong>Ingår alltid</strong></li>
           <li><span>Avbokning</span><strong>Kostnadsfri till 48 h före</strong></li>
         </ul>
-        <p class="small-note">Har du frågor innan du bokar? <a href="kontakta.html">Hör av dig till oss</a>, så hjälper vi gärna till.</p>
+        <p class="small-note">Har du frågor innan du bokar? <a href="kontakta.html">Hör av dig till oss</a>, så hjälper
+          vi gärna till.</p>
       </div>
       <div class="form-panel">
         <h2>Skicka en bokningsförfrågan</h2>
@@ -64,22 +74,30 @@
             <div class="form-field">
               <label for="guests">Antal gäster</label>
               <select id="guests" name="guests">
-                <option value="1">1 gäst</option><option value="2" selected>2 gäster</option><option value="3">3 gäster</option><option value="4">4 gäster</option>
+                <option value="1">1 gäst</option>
+                <option value="2" selected>2 gäster</option>
+                <option value="3">3 gäster</option>
+                <option value="4">4 gäster</option>
               </select>
             </div>
             <div class="form-field">
               <label for="room">Önskat rum</label>
               <select id="room" name="room">
-                <option>Välj gärna</option><option>Dubbelrum Hav</option><option>Dubbelrum Trädgård</option><option>Familjerum</option>
+                <option value="" selected disabled>Välj gärna</option>
+                <option>Dubbelrum Hav</option>
+                <option>Dubbelrum Trädgård</option>
+                <option>Familjerum</option>
               </select>
             </div>
             <div class="form-field form-field-wide">
               <label for="message">Önskemål eller frågor</label>
-              <textarea id="message" name="message" rows="4" placeholder="Berätta gärna om något som gör vistelsen extra fin."></textarea>
+              <textarea id="message" name="message" rows="4"
+                placeholder="Berätta gärna om något som gör vistelsen extra fin."></textarea>
             </div>
           </div>
           <button class="button button-dark" type="submit">Skicka förfrågan <span aria-hidden="true">→</span></button>
-          <p class="form-disclaimer">Det här är en skoluppgift: formuläret visar en bekräftelse i webbläsaren men skickar ingen riktig bokning.</p>
+          <p class="form-disclaimer">Det här är en skoluppgift: formuläret visar en bekräftelse i webbläsaren men
+            skickar ingen riktig bokning.</p>
           <p class="form-status" data-form-status role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -87,11 +105,32 @@
   </main>
   <footer class="site-footer">
     <div class="section-wrap footer-main">
-      <div><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">H</span><span>HAVSGLIMT<span class="brand-subtitle">HOTELL · GOTLAND</span></span></a><p class="footer-note">En liten plats med stor utsikt.</p></div>
-      <div class="footer-contact"><h2>Hitta hit</h2><address>Strandvägen 12<br>623 55 Klintehamn</address><a href="tel:+46498123456">+46 (0)498 12 34 56</a><br><a href="mailto:hej@havsglimt.se">hej@havsglimt.se</a></div>
-      <div class="footer-links"><h2>Utforska</h2><a href="boka.html">Boka vistelse</a><a href="restaurang.html">Restaurang</a><a href="kontakta.html">Kontakta oss</a></div>
+      <div><a class="brand brand-footer" href="index.html"><span class="brand-mark"
+            aria-hidden="true">H</span><span>HAVSGLIMT<span class="brand-subtitle">HOTELL ·
+              GOTLAND</span></span></a>
+        <p class="footer-note">En liten plats med stor utsikt.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Hitta hit</h2>
+        <address>Strandvägen 12<br>623 55 Klintehamn</address><a href="tel:+46498123456">+46 (0)498 12 34
+          56</a><br><a href="mailto:hej@havsglimt.se">hej@havsglimt.se</a>
+      </div>
+      <div class="footer-links">
+        <h2>Utforska</h2>
+        <ul>
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="boka.html">Boka vistelse</a></li>
+          <li><a href="restaurang.html">Restaurang</a></li>
+          <li><a href="hitta.html">Hitta hit</a></li>
+          <li><a href="kontakta.html">Kontakta oss</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom section-wrap"><p>© 2026 Havsglimt Hotell</p><p>En fiktiv hotellwebbplats skapad som skoluppgift.</p></div>
+    <div class="footer-bottom section-wrap">
+      <p>© 2026 Havsglimt Hotell</p>
+      <p>En fiktiv hotellwebbplats skapad som skoluppgift.</p>
+    </div>
   </footer>
 </body>
+
 </html>
